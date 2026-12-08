@@ -1,4 +1,4 @@
 zsh
 zsh-completions
 zsh-autosuggestions
-zsh-sytax-highlighting
+zsh-syntax-highlighting
