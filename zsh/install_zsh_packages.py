@@ -1,7 +1,10 @@
 import subprocess
 from pathlib import Path
 
+# 1
+
 SCRIPT_DIR = Path(__file__).parent
+
 
 def read_packages(path):
     packages = []
@@ -11,6 +14,7 @@ def read_packages(path):
             packages.append(line)
 
     return packages
+
 
 if __name__ == "__main__":
     packages = read_packages(SCRIPT_DIR / "zsh_packages.txt")
