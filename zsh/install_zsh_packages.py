@@ -11,7 +11,8 @@ def read_packages(path):
         if line and not line.startswith("#"):
             packages.append(line)
 
-    return packagesgit l
+    return packages
+
 
 if __name__ == "__main__":
     packages = read_packages(SCRIPT_DIR / "zsh_packages.txt")
