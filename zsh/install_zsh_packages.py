@@ -1,5 +1,10 @@
+import sys
 import subprocess
 from pathlib import Path
+
+CORE_PATH = Path(__file__).parent.parent
+sys.path.insert(0, str(CORE_PATH))
+
 from core.read_packages import read_packages
 
 # 1
