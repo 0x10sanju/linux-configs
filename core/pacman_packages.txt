@@ -53,9 +53,3 @@ podman
 podman-compose
 podman-docker
 podman-desktop
-
-# Virtual machine
-qemu-desktop
-virt-manager
-dnsmasq
-dmidecode
