@@ -1,5 +1,5 @@
-import sys
 import subprocess
+import sys
 from pathlib import Path
 
 CORE_PATH = Path(__file__).parent.parent
