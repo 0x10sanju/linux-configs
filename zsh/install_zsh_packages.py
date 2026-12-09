@@ -17,7 +17,7 @@ def read_packages(path):
 
 
 if __name__ == "__main__":
-    packages = read_packages(SCRIPT_DIR / "zsh_packages.txt")
+    packages = read_packages(SCRIPT_DIR / "packages.txt")
     if packages:
         print("[ZSH] Installing zsh packages")
         subprocess.run(

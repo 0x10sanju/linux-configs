@@ -1,0 +1,3 @@
+brave-origin-bin
+shelly-bin
+visual-studio-code-bin

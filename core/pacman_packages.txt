@@ -1,0 +1,61 @@
+# Base system
+base-devel
+git
+curl
+wget
+unzip
+unrar
+less
+man-db
+man-pages
+lsof
+pv
+tree
+
+# Networking
+nmap
+tcpdump
+
+# Terminal and shell tools
+ghostty
+tmux
+zellij
+bat
+ripgrep
+tokei
+fastfetch
+wl-clipboard
+
+# Editors
+vim
+neovim
+
+# Languages and dev tools
+python
+uv
+ruff
+rustup
+github-cli
+
+# Desktop apps
+firefox
+flatpak
+spotify-launcher
+
+# Zsh shell
+zsh
+zsh-completions
+zsh-autosuggestions
+zsh-syntax-highlighting
+
+# Containers
+podman
+podman-compose
+podman-docker
+podman-desktop
+
+# Virtual machine
+qemu-desktop
+virt-manager
+dnsmasq
+dmidecode
