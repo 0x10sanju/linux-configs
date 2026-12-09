@@ -11,7 +11,5 @@ SCRIPT_DIR = Path(__file__).parent
 if __name__ == "__main__":
     packages = read_packages(SCRIPT_DIR / "pacman_packages.txt")
     print('[CORE] Installing packages listed in "pacman_packages.txt"\n')
-    subprocess.run(
-        ["sudo", "pacman", "-S", "--needed", "--noconfirm", *packages], check=True
-    )
-    print("[CORE] Installed core packages / Core packages already exist")
+    subprocess.run(["sudo", "pacman", "-S", "--needed", *packages], check=True)
+    print("[CORE] Installed core packages / Core PACMAN packages already exist")
