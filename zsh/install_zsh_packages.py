@@ -1,20 +1,10 @@
 import subprocess
 from pathlib import Path
+from core.read_packages import read_packages
 
 # 1
 
 SCRIPT_DIR = Path(__file__).parent
-
-
-def read_packages(path):
-    packages = []
-    for line in path.read_text().splitlines():
-        line = line.strip()
-        if line and not line.startswith("#"):
-            packages.append(line)
-
-    return packages
-
 
 if __name__ == "__main__":
     packages = read_packages(SCRIPT_DIR / "packages.txt")
