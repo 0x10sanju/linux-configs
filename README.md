@@ -1,4 +1,5 @@
 # Order of execution
 
-1. zsh
-2. 
+
+1. core
+2. zsh
