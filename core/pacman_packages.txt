@@ -53,3 +53,8 @@ podman
 podman-compose
 podman-docker
 podman-desktop
+
+# Fonts
+adobe-source-code-pro-fonts
+ttf-jetbrains-mono
+
