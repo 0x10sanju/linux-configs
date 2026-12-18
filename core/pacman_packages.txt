@@ -58,3 +58,6 @@ podman-desktop
 adobe-source-code-pro-fonts
 ttf-jetbrains-mono
 
+# Others
+viu
+
