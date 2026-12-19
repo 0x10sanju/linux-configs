@@ -51,7 +51,6 @@ zsh-syntax-highlighting
 # Containers
 podman
 podman-compose
-podman-docker
 podman-desktop
 
 # Fonts
