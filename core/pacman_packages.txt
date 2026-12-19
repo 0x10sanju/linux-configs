@@ -36,6 +36,7 @@ uv
 ruff
 rustup
 github-cli
+pre-commit
 
 # Desktop apps
 firefox
