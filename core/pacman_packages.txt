@@ -60,4 +60,5 @@ ttf-jetbrains-mono
 
 # Others
 viu
+shellcheck
 
